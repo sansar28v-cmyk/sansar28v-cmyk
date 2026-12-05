@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=FF6B9D&center=true&vCenter=true&width=900&height=50&lines=AI+Engineer+🤖;LLM+Engineer+🧠;Agentic+AI+Developer+⚡;Automation+Engineer+⚙️;Full-Stack+AI+Developer+🚀;Reverse+Engineering+%26+Systems+Analysis+🔍" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=FF6B9D&center=true&vCenter=true&width=900&height=50&lines=AI+Engineer;LLM+Engineer;Agentic+AI+Developer;Automation+Engineer;Full-Stack+AI+Developer;Reverse+Engineering+%26+Systems+Analysis" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -147,4 +147,3 @@ Educational web project built end to end.
 <p align="center"><i>"Build things that solve real-world problems."</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8743b,50:8a3b5c,100:2b1b3d&height=120&section=footer" width="100%"/>
-Z
