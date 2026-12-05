@@ -1,21 +1,40 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b1b3d,45:8a3b5c,100:e8743b&height=230&section=header&text=Hi,%20I'm%20Sandeep&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%"/>
+  <img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/header.svg" width="100%" alt="Sandeep V, AI Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=800&color=FF6B9D&center=true&vCenter=true&width=800&height=40&lines=AI+Engineer+in+the+making;Agentic+AI+%7C+Automation;Reverse+Engineering+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=FFB38A&center=true&vCenter=true&width=900&height=45&lines=AI+Engineer+%7C+Agentic+Systems+%26+LLM+Pipelines;Designing+Intelligent+Automation+Workflows;Software+Reverse+Engineering+%26+Systems+Analysis;Full-Stack+AI+Product+Development" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sansar28v-cmyk&label=Visits&color=4c1&style=flat-square" />
-  <img src="https://img.shields.io/badge/dynamic/json?label=Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsansar28v-cmyk&color=4c1&style=flat-square" />
-  <img src="https://img.shields.io/badge/dynamic/json?label=Followers&query=followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsansar28v-cmyk&color=4c1&style=flat-square" />
-  <img src="https://img.shields.io/badge/CGPA-9.0-4c1?style=flat-square" />
+  <img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/stats.svg" width="100%" alt="Highlights" />
 </p>
 
 <p align="center">
-  I'm a 2nd year student pursuing B.Tech in Artificial Intelligence & Data Science from Agni College of Technology 🎓. I'm an passionate builder who loves turning ideas into working AI products 💡. I enjoy exploring agentic AI, LLM pipelines, automation and reverse engineering ✨. Apart from that, I love hackathons and building full-stack projects that solve real-life problems 🚀. I'm currently working as an AI & ML Intern and sharpening my deep learning and RAG skills 🤖.
+  <a href="https://sandeep-pf.vercel.app"><img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/btn-portfolio.svg" height="62" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/sandeep-v-5b7351375"><img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/btn-linkedin.svg" height="62" alt="LinkedIn" /></a>
+  <a href="mailto:sansar28v@gmail.com"><img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/btn-email.svg" height="62" alt="Email" /></a>
+  <a href="https://github.com/sansar28v-cmyk"><img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/btn-github.svg" height="62" alt="GitHub" /></a>
 </p>
+
+<h3 align="center">About Me 👨‍💻</h3>
+<hr/>
+
+<p align="center">
+  I'm a second-year B.Tech student in Artificial Intelligence & Data Science at Agni College of Technology, Chennai, maintaining a 9.0 CGPA 🎓. I'm a passionate builder who turns ideas into production-minded AI products 💡. My focus is on agentic AI systems, LLM pipelines, RAG and intelligent automation, along with software reverse engineering to understand how real systems work under the hood 🔍. I've competed in multiple hackathons and I'm currently working as an AI & ML Intern, sharpening my deep learning and LLM engineering skills 🤖.
+</p>
+
+<h3 align="center">Core Focus 🎯</h3>
+<hr/>
+
+<table align="center">
+<tr>
+<td align="center" width="25%"><b>🤖 Agentic AI</b><br/><sub>Autonomous agents, tool use, multi-step workflows</sub></td>
+<td align="center" width="25%"><b>🧠 LLM Engineering</b><br/><sub>RAG, prompt engineering, local inference</sub></td>
+<td align="center" width="25%"><b>⚡ Intelligent Automation</b><br/><sub>API-driven pipelines and workflow orchestration</sub></td>
+<td align="center" width="25%"><b>🔍 Reverse Engineering</b><br/><sub>Systems analysis and open-source exploration</sub></td>
+</tr>
+</table>
 
 <h3 align="center">Technology Stack 🛠️</h3>
 <hr/>
@@ -51,7 +70,21 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 </p>
 
-<h3 align="center">My Projects 🚀</h3>
+<h3 align="center">Experience 💼</h3>
+<hr/>
+
+<table>
+<tr>
+<td width="30%"><b>🤖 AI & ML Intern</b><br/><sub>Software Company, 2026 – present</sub></td>
+<td>Built and deployed <b>3 machine learning models</b> and <b>3 data pipelines</b>. Integrated RESTful APIs and TensorFlow tooling into product features, collaborating with a team of <b>5 engineers</b>.</td>
+</tr>
+<tr>
+<td><b>🌐 Freelance Web Developer</b><br/><sub>Independent, Chennai</sub></td>
+<td>Delivered web development, UI design and digital marketing for <b>10+ local businesses</b> using React and WordPress, from concept to deployment.</td>
+</tr>
+</table>
+
+<h3 align="center">Featured Projects 🚀</h3>
 <hr/>
 
 <table>
@@ -59,14 +92,14 @@
 <td width="50%" valign="top">
 
 **🏗️ Trendz: AI Static Site Builder**
-AI website generator on local LLM inference, no cloud-API dependency.
-`React` `TanStack Start` `Tailwind` `Ollama`
+AI-powered website generator and generative workspace on local LLM inference, with no cloud-API dependency.
+`React` `TanStack Start` `Tailwind CSS` `Ollama`
 
 </td>
 <td width="50%" valign="top">
 
 **🏥 Clinical Documentation Assistant**
-Turns raw inputs into clear, structured clinical documentation.
+AI assistant that turns raw inputs into clear, structured clinical documentation.
 `AI` `LLM` `Healthcare`
 
 </td>
@@ -75,15 +108,15 @@ Turns raw inputs into clear, structured clinical documentation.
 <td valign="top">
 
 **😀 Aura: Real-Time Emotion Detection**
-Live facial emotion recognition with MJPEG streaming.
+Live facial emotion recognition with MJPEG streaming and throttled inference for a smooth feed.
 `Python` `Flask` `OpenCV` `DeepFace`
 
 </td>
 <td valign="top">
 
 **🚕 RideCheck: Ride Fare Comparison**
-Compares Ola, Uber and Rapido fares in real time.
-`React` `Node.js` `Express` `Distance Matrix API`
+Compares Ola, Uber and Rapido fares in real time, with deep links to book.
+`React` `Vite` `Node.js` `Express` `Distance Matrix API`
 
 </td>
 </tr>
@@ -91,51 +124,74 @@ Compares Ola, Uber and Rapido fares in real time.
 <td valign="top">
 
 **🩺 QueueSense: Clinic Management SaaS**
-QR check-in, AI urgency triage, live queue, English/Tamil/Hindi input.
-`React` `Supabase` `Groq`
+QR-code check-in, AI urgency triage, live queue tracking and symptom input in English, Tamil and Hindi.
+`React` `Supabase` `Groq` `Tailwind CSS`
 
 </td>
 <td valign="top">
 
 **🎓 Lumora: Educational Platform**
-Educational web project built end to end.
+Educational web project designed and built end to end.
 `Web Development`
 
 </td>
 </tr>
 </table>
 
-<h3 align="center">My GitHub Stats 📊</h3>
+<h3 align="center">GitHub Analytics 📊</h3>
 <hr/>
 
 <p align="center">
+  <img height="180" src="./profile-summary-card-output/radical/0-profile-details.svg" />
   <img height="180" src="./profile-summary-card-output/radical/3-stats.svg" />
-  <img height="180" src="./profile-summary-card-output/radical/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
-  <img height="180" src="./profile-summary-card-output/radical/1-repos-per-language.svg" />
-  <img height="180" src="./profile-summary-card-output/radical/4-productive-time.svg" />
+  <img height="170" src="./profile-summary-card-output/radical/1-repos-per-language.svg" />
+  <img height="170" src="./profile-summary-card-output/radical/2-most-commit-language.svg" />
+  <img height="170" src="./profile-summary-card-output/radical/4-productive-time.svg" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sansar28v-cmyk&theme=radical&hide_border=false&border_radius=8" />
+  <img src="https://streak-stats.demolab.com?user=sansar28v-cmyk&theme=radical&border_radius=8" />
 </p>
 
 <h3 align="center">Achievements 🏆</h3>
 <hr/>
 
 <p align="center">
-  🥈 2nd Place, college coding contest &nbsp;|&nbsp; 🌍 4 hackathons (international, offline, online) &nbsp;|&nbsp; 🧩 Prompt engineering contests
+  🥈 2nd Place, college coding contest &nbsp;|&nbsp; 🌍 4 hackathons (international, offline, online) &nbsp;|&nbsp; 🧩 Prompt engineering contests &nbsp;|&nbsp; 🏅 Winner of several technical events
 </p>
+
+<h3 align="center">Certifications 📜</h3>
+<hr/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tata-GenAI%20Powered%20Data%20Analytics-0A3D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/Amazon-Prompt%20Engineering-FF9900?style=flat-square&logo=amazon&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deloitte-Data%20Analytics-86BC25?style=flat-square" />
+  <img src="https://img.shields.io/badge/British%20Airways-Data%20Science-075AAA?style=flat-square" />
+  <img src="https://img.shields.io/badge/Google-Gemini%20Certified%20Student-4285F4?style=flat-square&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codegalata-C%20%7C%20C++%20%7C%20Python-8A2BE2?style=flat-square" />
+</p>
+
+<h3 align="center">Currently 🔭</h3>
+<hr/>
+
+<table align="center">
+<tr><td>🔨 <b>Building</b></td><td>Agentic AI systems and intelligent automation workflows</td></tr>
+<tr><td>🌱 <b>Learning</b></td><td>Deep learning, RAG and advanced LLM engineering</td></tr>
+<tr><td>🔍 <b>Exploring</b></td><td>Software reverse engineering and open source</td></tr>
+<tr><td>🤝 <b>Looking for</b></td><td>AI Engineer internships, collaborations and hackathon teams</td></tr>
+</table>
 
 <h3 align="center">Let's Connect 🤝</h3>
 <hr/>
 
 <p align="center">
-  <a href="https://sandeep-pf.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF6B9D?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/sandeep-v-5b7351375"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sansar28v@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://sandeep-pf.vercel.app"><img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/btn-portfolio.svg" height="62" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/sandeep-v-5b7351375"><img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/btn-linkedin.svg" height="62" alt="LinkedIn" /></a>
+  <a href="mailto:sansar28v@gmail.com"><img src="https://raw.githubusercontent.com/sansar28v-cmyk/sansar28v-cmyk/main/assets/btn-email.svg" height="62" alt="Email" /></a>
 </p>
 
 <p align="center"><i>"Build things that solve real-world problems."</i></p>
